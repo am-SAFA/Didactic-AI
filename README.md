@@ -99,7 +99,7 @@ Contributions should align with the project's goals, design principles, and long
 
 This project is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
 
-For more information, see the ""LICENSE"" (LICENSE) file.
+For more information, see the LICENSE file.
 
 ---
 
