@@ -4,7 +4,7 @@ Structured Learning · Clear Explanations · Better AI Interaction
 
 <p align="center">
   <strong>An open-source framework for structured AI learning, teaching, and reasoning.</strong>
-</p>---
+</p>
 
 📌 About
 
@@ -40,34 +40,6 @@ Human-Centered Learning
 
 Adapting explanations, examples, and teaching approaches to the audience's knowledge and needs.
 
-📂 Project Structure
-
-Didactic-AI/
-│
-├── README.md
-├── LICENSE
-├── CHANGELOG.md
-│
-├── instructions/
-│   ├── CORE.md
-│   ├── REASONING.md
-│   ├── TEACHING.md
-│   ├── FEEDBACK.md
-│   └── SELF-CHECK.md
-│
-├── examples/
-│   ├── mathematics.md
-│   ├── programming.md
-│   └── science.md
-│
-├── benchmarks/
-│   ├── test-cases.md
-│   └── evaluation.md
-│
-└── docs/
-    ├── installation.md
-    ├── usage.md
-    └── limitations.md
 
 🧩 Core Modules
 
