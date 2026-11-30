@@ -1,111 +1,161 @@
-🧠 Didactic AI
+🧠 DIDACTIC AI
 
-An Educational and Cognitive Instruction Framework for AI Models
+An Educational & Cognitive Instruction Framework for AI Models
 
-Didactic AI is an open-source project focused on improving the quality of interaction, teaching, analysis, and problem-solving in artificial intelligence models.
+<p align="center">
+  **Better Instructions. Better Learning. Better AI Interaction.**
+</p>---
 
-The project provides a collection of structured instructions designed to guide different AI models toward more accurate, understandable, organized, and educational responses.
+🌟 About the Project
+
+Didactic AI is an open-source initiative focused on improving the quality of interaction, teaching, reasoning, and problem-solving in artificial intelligence models.
+
+It provides a collection of carefully structured instructions designed to guide AI models toward more accurate, understandable, organized, and educational interactions.
+
+The core idea is simple:
+
+«AI should not only provide answers. It should help users understand, analyze, learn, and think more effectively.»
 
 ---
 
-🎯 Project Goals
+🎯 Project Objectives
 
-The primary goal of Didactic AI is to establish a general-purpose framework for improving how AI models interact with information and users.
+Didactic AI aims to improve several aspects of AI interaction:
 
-Key objectives:
+- Better Understanding: Encourage clearer and more meaningful explanations.
+- Structured Reasoning: Promote systematic analysis and problem-solving.
+- Effective Teaching: Support conceptual and step-by-step learning.
+- Reliable Responses: Encourage accuracy and awareness of uncertainty.
+- Constructive Feedback: Help users recognize mistakes and improve.
+- Response Evaluation: Encourage reviewing answers before presenting them.
 
-- Encourage educational approaches to answering questions.
-- Promote structured problem analysis.
-- Improve attention to information accuracy and reliability.
-- Reduce ambiguous and unnecessary responses.
-- Enhance the clarity of explanations.
-- Encourage response verification and evaluation.
-- Support more effective learning experiences.
+---
 
-⚙️ Core Focus Areas
+⚙️ Core Components
 
-Didactic AI focuses on five main areas:
+🧩 01. Reasoning
 
-Reasoning
+Encouraging structured analysis, logical thinking, and systematic approaches to complex problems.
 
-Encouraging structured analysis, logical thinking, and systematic problem-solving.
+📚 02. Teaching
 
-Teaching
+Promoting conceptual explanations, progressive learning, and effective knowledge transfer.
 
-Promoting conceptual explanations, step-by-step instruction, and effective knowledge transfer.
-
-Reliability
+🛡️ 03. Reliability
 
 Emphasizing information accuracy, uncertainty awareness, and responsible responses.
 
-Feedback
+🔄 04. Feedback
 
 Encouraging constructive feedback that helps users identify mistakes and improve their understanding.
 
-Self-Review
+🔍 05. Self-Review
 
 Promoting response evaluation, consistency checks, and reviewing generated information before presenting a final answer.
 
+---
+
 🌐 Cross-Model Compatibility
 
-Didactic AI is designed with a model-independent approach.
+Didactic AI follows a model-independent design philosophy.
 
-The project's text-based instructions can be used in environments that support System Instructions, Custom Instructions, or Project Instructions.
+Its text-based instructions can be adapted for AI environments that support:
 
-Compatibility and effectiveness must be evaluated separately for each model.
+- System Instructions
+- Custom Instructions
+- Project Instructions
+- Other instruction-based configuration systems
 
-📖 How to Use
-
-1. Download the desired instruction file from the repository.
-2. Place its contents in the appropriate system instructions or configuration section of your AI tool.
-3. Start interacting with the model.
-4. Evaluate the response quality and compare it with the model's default behavior.
-
-🧪 Evaluation and Testing
-
-One of the project's development goals is to evaluate instruction performance across different AI models.
-
-Evaluation criteria include:
-
-- Explanation quality
-- Response accuracy
-- Problem-solving capabilities
-- Conceptual teaching quality
-- Instruction adherence
-
-Experimental results will be published after testing and evaluation.
-
-⚠️ Limitations
-
-- Didactic AI is not an independent AI model.
-- This project does not retrain underlying foundation models.
-- Instructions cannot guarantee correct responses.
-- Effectiveness depends on the model and its operating environment.
-- Using this project does not replace human evaluation and verification.
-
-🤝 Contributing
-
-Contributions from developers, researchers, and AI enthusiasts are welcome.
-
-You can contribute to the project by:
-
-- Suggesting instruction improvements.
-- Reporting issues.
-- Sharing experimental results.
-- Proposing new features.
-
-📜 License
-
-This project is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
-
-Use, redistribution, and adaptation of materials covered by this license are permitted, subject to the attribution requirements.
-
-🚀 Vision
-
-The vision of Didactic AI is to develop a general-purpose, extensible, and evidence-based framework for improving interaction and learning through artificial intelligence models.
-
-Better Instructions. Better Learning. Better AI Interaction.
+Compatibility and effectiveness may vary between models and platforms.
 
 ---
 
-Created with an interest in artificial intelligence and research.
+📖 How to Use
+
+Getting started is simple:
+
+Step 1 — Download
+
+Download the instruction files from this repository.
+
+Step 2 — Configure
+
+Place the selected instructions in the appropriate configuration section of your AI environment.
+
+Step 3 — Interact
+
+Start using your AI model with the selected instructions.
+
+Step 4 — Evaluate
+
+Compare the results with the model's default behavior and assess the differences.
+
+---
+
+🧪 Research & Evaluation
+
+A major development objective is to evaluate the effectiveness of Didactic AI through structured experiments.
+
+The evaluation process will focus on:
+
+- Explanation quality
+- Response accuracy
+- Problem-solving performance
+- Conceptual teaching quality
+- Instruction adherence
+
+Experimental findings will be documented and published after proper testing.
+
+---
+
+⚠️ Limitations
+
+Didactic AI is an instruction framework, not an independent artificial intelligence model.
+
+- It does not retrain or modify underlying AI models.
+- Instructions cannot guarantee correct or error-free responses.
+- Results depend on the capabilities of the selected model.
+- Not every platform supports the same instruction mechanisms.
+- Human evaluation remains important.
+
+---
+
+🤝 Contributing
+
+Contributions from developers, researchers, educators, and AI enthusiasts are welcome.
+
+You can help improve Didactic AI by:
+
+- Suggesting better instructions.
+- Reporting issues and inconsistencies.
+- Sharing experimental results.
+- Proposing new capabilities.
+- Improving documentation.
+
+Every meaningful contribution helps the project evolve.
+
+---
+
+📜 License
+
+Didactic AI is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+You are free to share and adapt the licensed materials, including for commercial purposes, provided that the license conditions are followed.
+
+---
+
+🚀 Vision
+
+The long-term vision of Didactic AI is to develop an extensible, model-independent, and evidence-based instruction framework that contributes to better AI interaction, reasoning, and learning.
+
+We believe that improving the way AI communicates and teaches is an important step toward more effective human-AI collaboration.
+
+---
+
+<p align="center">🧠 DIDACTIC AI
+
+Better Instructions. Better Learning. Better AI Interaction.
+
+An open-source project dedicated to advancing AI interaction.
+
+</p>
